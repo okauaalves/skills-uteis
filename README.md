@@ -4,13 +4,13 @@ Três ajudantes de graça para o Claude (e outros agentes que leem `SKILL.md`), 
 
 | Skill | Peça assim | Baixar |
 |---|---|---|
-| **Conferir pagamento** | "Confere esse Pix antes de eu pagar" | [confere-pagamento.zip](dist/confere-pagamento.zip) |
-| **Limpar foto** | "Tira a localização dessa foto" | [limpa-foto.zip](dist/limpa-foto.zip) |
-| **Que fonte é essa** | "Que fonte é a desse print?" | [que-fonte.zip](dist/que-fonte.zip) |
+| **Conferir pagamento** | "Confere esse Pix antes de eu pagar" | [confere-pagamento.zip](https://github.com/okauaalves/skills-uteis/raw/master/dist/confere-pagamento.zip) |
+| **Limpar foto** | "Tira a localização dessa foto" | [limpa-foto.zip](https://github.com/okauaalves/skills-uteis/raw/master/dist/limpa-foto.zip) |
+| **Que fonte é essa** | "Que fonte é a desse print?" | [que-fonte.zip](https://github.com/okauaalves/skills-uteis/raw/master/dist/que-fonte.zip) |
 
 ## Instalar no app do Claude
 
-1. Baixe o `.zip` (abra o link e clique em **Download**). Não precisa descompactar.
+1. Baixe o `.zip` (o link baixa o arquivo direto). Não precisa descompactar.
 2. Deixe ligada a opção de execução de código e criação de arquivos, em **Settings > Capabilities**.
 3. Em **Customize > Skills**, clique em **+**, depois **Create skill** e **Upload a skill**. Em versões mais novas, o caminho é **Plugins > Add > Upload plugin**.
 4. Abra uma conversa nova e peça em português.
